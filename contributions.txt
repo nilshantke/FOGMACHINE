@@ -1,0 +1,32 @@
+I contributed to the development of FOGMACHINE, with a focus on modeling object dynamics, observation processes, and automated scene graph generation from https://www.openstreetmap.org.
+
+My main responsibilities included:
+
+Object Behavior & Observation Modeling
+Designed and implemented the simulation of semi-static object behavior, including appearance and disappearance processes.
+Developed the observation model to represent partial observability from mobile agents.
+Automated Scene Graph Generation from OpenStreetMap
+
+Core Implementation
+Fully responsible for:
+
+observation_model.py
+utils.py
+all modules in scene_graph_generator/
+run_sim_parallel.py
+vis_sim.py
+daily_trends_plotter.py
+mean_order_time.py
+plot_from_model_csv.py
+plot_node_distribution.py
+verify_distributions.py
+  
+
+Contributed to:
+
+sim.py
+state_loader.py
+states.py
+visualizer.py
+create_plots.ipynb
+README.md
