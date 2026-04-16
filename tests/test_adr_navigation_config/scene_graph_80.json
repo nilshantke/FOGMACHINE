@@ -1,0 +1,153 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "geometry": { "type": "Point", "coordinates": [0.0, 20.0] },
+      "type": "depot",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 10001)"
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [0.0, 0.0] },
+      "type": "university",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 10002)"
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [0.0, -20.0] },
+      "type": "residential",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 10003)"
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [20.0, 20.0] },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 20001
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [20.0, 0.0] },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 20002
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [20.0, -20.0] },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 20003
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [40.0, 20.0] },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 20004
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [40.0, 0.0] },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 20005
+    },
+    {
+      "geometry": { "type": "Point", "coordinates": [40.0, -20.0] },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 20006
+    }
+  ],
+  "links": [
+    {
+      "relation": "access_edge",
+      "geometry": { "type": "LineString", "coordinates": [[0.0, 20.0], [20.0, 20.0]] },
+      "cost": 20.0,
+      "source": "building_('way', 10001)",
+      "target": 20001
+    },
+    {
+      "geometry": { "type": "LineString", "coordinates": [[20.0, 20.0], [40.0, 20.0]] },
+      "cost": 20.0,
+      "source": 20001,
+      "target": 20004
+    },
+    {
+      "geometry": { "type": "LineString", "coordinates": [[20.0, 20.0], [20.0, 0.0]] },
+      "cost": 20.0,
+      "source": 20001,
+      "target": 20002
+    },
+    {
+      "relation": "access_edge",
+      "geometry": { "type": "LineString", "coordinates": [[0.0, 0.0], [20.0, 0.0]] },
+      "cost": 20.0,
+      "source": "building_('way', 10002)",
+      "target": 20002
+    },
+    {
+      "geometry": { "type": "LineString", "coordinates": [[20.0, 0.0], [40.0, 0.0]] },
+      "cost": 20.0,
+      "source": 20002,
+      "target": 20005
+    },
+    {
+      "geometry": { "type": "LineString", "coordinates": [[40.0, 20.0], [40.0, 0.0]] },
+      "cost": 20.0,
+      "source": 20004,
+      "target": 20005
+    },
+    {
+      "geometry": { "type": "LineString", "coordinates": [[20.0, 0.0], [20.0, -20.0]] },
+      "cost": 20.0,
+      "source": 20002,
+      "target": 20003
+    },
+    {
+      "geometry": { "type": "LineString", "coordinates": [[20.0, -20.0], [40.0, -20.0]] },
+      "cost": 20.0,
+      "source": 20003,
+      "target": 20006
+    },
+    {
+      "relation": "access_edge",
+      "geometry": { "type": "LineString", "coordinates": [[0.0, -20.0], [20.0, -20.0]] },
+      "cost": 20.0,
+      "source": "building_('way', 10003)",
+      "target": 20003
+    },
+    {
+      "geometry": { "type": "LineString", "coordinates": [[40.0, 0.0], [40.0, -20.0]] },
+      "cost": 20.0,
+      "source": 20005,
+      "target": 20006
+    }
+  ]
+}

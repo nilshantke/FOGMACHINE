@@ -1,0 +1,48 @@
+{
+    "path_to_scene_graph": "scene_graph_observation_model_test.json",
+    "path_to_observation_dependencies": "observation_dependencies.json",
+    "max_time": 53600,
+    "random_seed": 42,
+    "order_generation_scaling_factor": 1.0,
+    "n_adrs": 1,
+    "depot_radius": 50,
+    "adr_velocity": 1.67,
+    "adr_observation_radius": 20.0,
+    "adr_max_time_to_replaning": 0,
+    "transfer_time_mean": 3000.0,
+    "transfer_time_standard_deviation": 1.0,
+    "objects_footprint":{"trashcan": 0.5, "car": 5.0, "bicycle": 1.0},
+    "pois_for_semi_static_objects": [
+        { "name": "education",
+            "num_of_buildings": 42600,
+            "types": ["university"], 
+            "arriving_objects": [ {"type": "bicycle", "hourly_arrival_rate": [0.036, 0.036, 0.036, 0.036, 0.072, 1.8, 0.36, 0.36, 0.288, 0.18, 1.8, 1.8, 1.8, 1.08, 0.72, 0.36, 0.18, 0.072, 0.072, 0.072, 0.036, 0.036, 0.036, 0.036], "lifetime": 36000, "possible_parent_nodes_with_capacity": [{"node_type": "side_walk", "capacity": 10000}]} ] }
+    ,
+        { "name": "housing",
+        "num_of_buildings": 19957268,
+        "types": ["residential", "house", "detached", "apartments", "semidetached_house", "terrace"],
+        "arriving_objects": [
+        {
+          "type": "bicycle",
+          "hourly_arrival_rate": [0.000001, 0.000001, 0.000001, 0.000001, 0.000001, 0.000001,
+ 0.000001, 0.000001, 0.000001, 0.000001, 0.000001, 0.000001,
+ 0.000001, 0.000001, 0.000001, 0.000001, 0.000001, 0.000001,
+ 0.000001, 0.000001, 0.000001, 0.000001, 0.000001, 0.000001]
+,
+          "lifetime": 43200,
+          "possible_parent_nodes_with_capacity": [{"node_type": "side_walk", "capacity": 5}]
+        }
+    
+      ]
+    }
+       ],
+
+    "order_categories": [
+        {
+            "name": "residential",
+            "building_types": ["residential"],
+            "distribution": "exponential",
+            "hourly_rates": [0.036, 0.036, 0.036, 0.036, 0.036, 0.072, 0.072, 0.18, 0.18, 0.18, 0.288, 0.36, 0.36, 0.36, 0.216, 0.216, 0.288, 0.36, 0.36, 0.36, 0.18, 0.18, 0.072, 0.036]
+        }
+    ]
+}

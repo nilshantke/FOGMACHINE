@@ -1,0 +1,47 @@
+{
+    "path_to_scene_graph": "scene_graph_80.json",
+    "path_to_observation_dependencies": "observation_dependencies.json",
+    "max_time": 70000,
+    "random_seed": 42,
+    "order_generation_scaling_factor": 1.0,
+    "n_adrs": 1,
+    "depot_radius": 2984,
+    "adr_velocity": 1.67,
+    "adr_observation_radius": 1,
+    "adr_max_time_to_replaning": 0,
+    "transfer_time_mean": 30.0,
+    "transfer_time_standard_deviation": 1.0,
+    "objects_footprint":{"trashcan": 0.5, "car": 5.0, "bicycle": 1.0},
+    "pois_for_semi_static_objects": [
+        {
+            "type": "university",
+            "arriving_objects": [
+                {
+                    "type": "bicycle",
+                    "hourly_arrival_rate": [
+    0.000000036, 0.000000036, 0.000000036, 0.000000036, 0.000000036, 0.000000036,
+    0.000000036, 0.000000036, 0.000000036, 0.000000036, 0.000000036, 36.0,
+    0.000000036, 0.000000036, 0.000000036, 0.000000036, 0.000000036, 0.000000036,
+    0.000000036, 0.000000036, 0.000000036, 0.000000036, 0.000000036, 0.000000036
+]
+,
+                    "lifetime": 20000,
+                    "possible_parent_nodes_with_capacity": [
+                        {
+                            "node_type": "side_walk",
+                            "capacity": 200
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "order_categories": [
+        {
+            "name": "residential",
+            "building_types": ["residential"],
+            "distribution": "exponential",
+            "hourly_rates": [0.036, 0.036, 0.036, 0.036, 0.036, 0.072, 0.072, 0.18, 0.18, 0.18, 0.288, 0.36, 0.36, 0.36, 0.216, 0.216, 0.288, 0.36, 0.36, 0.36, 0.18, 0.18, 0.072, 0.036]
+        }
+    ]
+}

@@ -1,0 +1,1994 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937447.2803559189,
+          6277302.868645308
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 21657141
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937378.0952923909,
+          6277315.988638328
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 21657142
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937517.177864188,
+          6277298.540579635
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 21657144
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937519.9385875596,
+          6277365.023307478
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 21657155
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937309.9677640254,
+          6277319.807527576
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 28988072
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937378.9524524702,
+          6277342.500251736
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 968236271
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937368.43276059,
+          6277357.50430028
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 968236289
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937379.7094250073,
+          6277358.556621427
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 968236308
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937371.3048034526,
+          6277359.031863277
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 968236317
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937361.7313272443,
+          6277316.905171591
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1680528808
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937316.1905235607,
+          6277469.475399832
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1680559488
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937431.4618562773,
+          6277303.937932462
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1772489845
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937432.419203898,
+          6277321.114436739
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1772489846
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937395.1271744823,
+          6277396.711837983
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1811526523
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937381.201106184,
+          6277389.243721535
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1839626461
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937316.090336019,
+          6277392.841995
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1839626462
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937321.3112201373,
+          6277319.17953234
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1845368571
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937332.3207177768,
+          6277346.234288474
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1845368609
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937333.9571142914,
+          6277375.190102121
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1845368707
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937334.2688088655,
+          6277380.689341717
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1845368741
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937324.8623118936,
+          6277380.960909197
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1845368746
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937325.4857010421,
+          6277392.315832276
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1845368773
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937319.4187887937,
+          6277439.195362349
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 1845374850
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937398.4890231043,
+          6277340.174966052
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3286558925
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937471.3698937265,
+          6277301.120445966
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3489328004
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937472.3161093983,
+          6277318.975858217
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3489328005
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937399.5242943687,
+          6277359.507105155
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3698330357
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937449.7182527673,
+          6277362.9695825
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3876938501
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937457.4215615302,
+          6277379.857666363
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3876938503
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937448.7943009936,
+          6277404.196934045
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3876938507
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937381.2345020312,
+          6277390.907074173
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [
+        {
+          "type": "bicycle",
+          "id": "baae3b8e-7111-4dda-bd0c-740fd05f1d1e",
+          "lifetime": 18000.0,
+          "spawn_time": 21660.0
+        }
+      ],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 3888223630
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937489.6262902166,
+          6277364.463200618
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 4069223152
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937490.3498669068,
+          6277378.075505167
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 4078947383
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937379.809612549,
+          6277360.559426552
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 5435790547
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937378.9079246735,
+          6277341.227285041
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": 5435790548
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937411.5571176892,
+          6277305.8876457075
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "37595f02-1da6-4ce1-b241-329018b3dac2"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937519.1087942303,
+          6277345.040528817
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "c4a0302a-5bd2-452f-84e0-d6d77864cb1e"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937518.2790009009,
+          6277325.057750155
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "ef4df096-1adf-4c92-941f-0b7bf0e6ea8c"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937491.3318862088,
+          6277299.888027151
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "0b52fc59-f3ad-4767-b302-6f9e84288dad"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937314.4195711871,
+          6277372.911903558
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "061fa00f-24b8-4e73-9460-c95e80e26e78"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937312.7488063552,
+          6277352.981812117
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "cce24b16-9211-4861-85fd-e1e4a0f80088"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937341.2796341821,
+          6277318.05594855
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "74be0594-4923-4399-9c6e-9417a959bd1e"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937345.4553667251,
+          6277391.214718064
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "06a1045a-266c-4232-8cf5-2aa8bd56555d"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937317.6376265794,
+          6277419.316989739
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "0d8c2dab-04a1-4e1f-8dd5-abcc7bbe6a34"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937456.359768176,
+          6277359.88587138
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "f163e4ba-10d8-43f4-8f00-8fb119638316"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937455.2979748216,
+          6277339.914076395
+        ]
+      },
+      "type": "side_walk",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "c0f9f456-6bdc-46fb-b232-49bd5c0fd51c"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937481.5780809498,
+          6277235.199207624
+        ]
+      },
+      "type": "other",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 37787397)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937421.8993787726,
+          6277345.086952154
+        ]
+      },
+      "type": "other",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 37787399)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937420.9375848665,
+          6277399.333637916
+        ]
+      },
+      "type": "depot",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 37787400)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937350.841693855,
+          6277359.044900485
+        ]
+      },
+      "type": "university",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 37787402)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937346.944518322,
+          6277476.4417457925
+        ]
+      },
+      "type": "residential",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 42577041)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937450.8702990351,
+          6277323.938189458
+        ]
+      },
+      "type": "other",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 173779197)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937482.1686259845,
+          6277341.864124181
+        ]
+      },
+      "type": "other",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 173779243)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937465.5952388707,
+          6277487.722326794
+        ]
+      },
+      "type": "other",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 403349963)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937515.3302488723,
+          6277424.13248387
+        ]
+      },
+      "type": "other",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 403349964)"
+    },
+    {
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          937406.5846180533,
+          6277317.116805517
+        ]
+      },
+      "type": "other",
+      "last_observed": null,
+      "children": [],
+      "arrival_time_distr": null,
+      "ADRs": [],
+      "id": "building_('way', 662621183)"
+    }
+  ],
+  "links": [
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937471.3698937265,
+            6277301.120445966
+          ],
+          [
+            937467.484843498,
+            6277301.358065271
+          ],
+          [
+            937460.7054865084,
+            6277301.969086376
+          ],
+          [
+            937447.2803559189,
+            6277302.868645308
+          ]
+        ]
+      },
+      "cost": 24.154381574697222,
+      "source": 21657141,
+      "target": 3489328004
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937431.4618562773,
+            6277303.937932462
+          ],
+          [
+            937435.5584135384,
+            6277303.666367458
+          ],
+          [
+            937447.2803559189,
+            6277302.868645308
+          ]
+        ]
+      },
+      "cost": 15.854603573301695,
+      "source": 21657141,
+      "target": 1772489845
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937411.5571176892,
+            6277305.8876457075
+          ],
+          [
+            937378.0952923909,
+            6277315.988638328
+          ]
+        ]
+      },
+      "cost": 34.95316586833486,
+      "source": 21657142,
+      "target": "37595f02-1da6-4ce1-b241-329018b3dac2"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937378.9079246735,
+            6277341.227285041
+          ],
+          [
+            937378.3958550161,
+            6277325.510405401
+          ],
+          [
+            937378.0952923909,
+            6277315.988638328
+          ]
+        ]
+      },
+      "cost": 25.251728913350796,
+      "source": 21657142,
+      "target": 5435790548
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937361.7313272443,
+            6277316.905171591
+          ],
+          [
+            937373.0747833562,
+            6277316.277176568
+          ],
+          [
+            937378.0952923909,
+            6277315.988638328
+          ]
+        ]
+      },
+      "cost": 16.389619925128084,
+      "source": 21657142,
+      "target": 1680528808
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937518.2790009009,
+            6277325.057750155
+          ],
+          [
+            937517.177864188,
+            6277298.540579635
+          ]
+        ]
+      },
+      "cost": 26.540023256844044,
+      "source": 21657144,
+      "target": "ef4df096-1adf-4c92-941f-0b7bf0e6ea8c"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937491.3318862088,
+            6277299.888027151
+          ],
+          [
+            937517.177864188,
+            6277298.540579635
+          ]
+        ]
+      },
+      "cost": 25.88107788534168,
+      "source": 21657144,
+      "target": "0b52fc59-f3ad-4767-b302-6f9e84288dad"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937519.9385875596,
+            6277365.023307478
+          ],
+          [
+            937519.1087942303,
+            6277345.040528817
+          ]
+        ]
+      },
+      "cost": 19.999999999551882,
+      "source": 21657155,
+      "target": "c4a0302a-5bd2-452f-84e0-d6d77864cb1e"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937490.3498669068,
+            6277378.075505167
+          ],
+          [
+            937491.8526800326,
+            6277377.956694433
+          ],
+          [
+            937498.9437315961,
+            6277376.4121550545
+          ],
+          [
+            937508.4170202627,
+            6277371.931295162
+          ],
+          [
+            937519.9385875596,
+            6277365.023307478
+          ]
+        ]
+      },
+      "cost": 32.67817632390987,
+      "source": 21657155,
+      "target": 4078947383
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937321.3112201373,
+            6277319.17953234
+          ],
+          [
+            937309.9677640254,
+            6277319.807527576
+          ]
+        ]
+      },
+      "cost": 11.360826315795624,
+      "source": 28988072,
+      "target": 1845368571
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937312.7488063552,
+            6277352.981812117
+          ],
+          [
+            937309.9677640254,
+            6277319.807527576
+          ]
+        ]
+      },
+      "cost": 33.290649606912105,
+      "source": 28988072,
+      "target": "cce24b16-9211-4861-85fd-e1e4a0f80088"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937379.7094250073,
+            6277358.556621427
+          ],
+          [
+            937378.9524524702,
+            6277342.500251736
+          ]
+        ]
+      },
+      "cost": 16.074203404245488,
+      "source": 968236271,
+      "target": 968236308
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937378.9079246735,
+            6277341.227285041
+          ],
+          [
+            937378.9524524702,
+            6277342.500251736
+          ]
+        ]
+      },
+      "cost": 1.273745237990093,
+      "source": 968236271,
+      "target": 5435790548
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937371.3048034526,
+            6277359.031863277
+          ],
+          [
+            937370.4031155771,
+            6277342.975492682
+          ],
+          [
+            937378.9524524702,
+            6277342.500251736
+          ]
+        ]
+      },
+      "cost": 24.644204559034716,
+      "source": 968236271,
+      "target": 968236317
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937371.3048034526,
+            6277359.031863277
+          ],
+          [
+            937368.43276059,
+            6277357.50430028
+          ]
+        ]
+      },
+      "cost": 3.2530107462534477,
+      "source": 968236289,
+      "target": 968236317
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937350.841693855,
+            6277359.044900485
+          ],
+          [
+            937368.43276059,
+            6277357.50430028
+          ]
+        ]
+      },
+      "source": "06a1045a-266c-4232-8cf5-2aa8bd56555d",
+      "target": "building_('way', 37787402)"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937379.809612549,
+            6277360.559426552
+          ],
+          [
+            937379.7094250073,
+            6277358.556621427
+          ]
+        ]
+      },
+      "cost": 2.0053094305138943,
+      "source": 968236308,
+      "target": 5435790547
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937371.3048034526,
+            6277359.031863277
+          ],
+          [
+            937379.7094250073,
+            6277358.556621427
+          ]
+        ]
+      },
+      "cost": 8.418047178238186,
+      "source": 968236308,
+      "target": 968236317
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937341.2796341821,
+            6277318.05594855
+          ],
+          [
+            937361.7313272443,
+            6277316.905171591
+          ]
+        ]
+      },
+      "cost": 20.48404346607525,
+      "source": 1680528808,
+      "target": "74be0594-4923-4399-9c6e-9417a959bd1e"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937319.4187887937,
+            6277439.195362349
+          ],
+          [
+            937316.1905235607,
+            6277469.475399832
+          ]
+        ]
+      },
+      "cost": 30.451639798187326,
+      "source": 1680559488,
+      "target": 1845374850
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937346.944518322,
+            6277476.4417457925
+          ],
+          [
+            937316.1905235607,
+            6277469.475399832
+          ]
+        ]
+      },
+      "source": 1680559488,
+      "target": "building_('way', 42577041)"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937431.4618562773,
+            6277303.937932462
+          ],
+          [
+            937411.5571176892,
+            6277305.8876457075
+          ]
+        ]
+      },
+      "cost": 20.00000000000348,
+      "source": 1772489845,
+      "target": "37595f02-1da6-4ce1-b241-329018b3dac2"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937432.419203898,
+            6277321.114436739
+          ],
+          [
+            937432.1743010185,
+            6277316.803334557
+          ],
+          [
+            937432.129773222,
+            6277315.835882796
+          ],
+          [
+            937431.4618562773,
+            6277303.937932462
+          ]
+        ]
+      },
+      "cost": 17.203211732907697,
+      "source": 1772489845,
+      "target": 1772489846
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937381.2345020312,
+            6277390.907074173
+          ],
+          [
+            937394.7375562646,
+            6277390.092370799
+          ],
+          [
+            937395.1271744823,
+            6277396.711837983
+          ]
+        ]
+      },
+      "cost": 20.158532995752694,
+      "source": 1811526523,
+      "target": 3888223630
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937420.9375848665,
+            6277399.333637916
+          ],
+          [
+            937395.1271744823,
+            6277396.711837983
+          ]
+        ]
+      },
+      "source": 1811526523,
+      "target": "building_('way', 37787400)"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937381.2345020312,
+            6277390.907074173
+          ],
+          [
+            937381.201106184,
+            6277389.243721535
+          ]
+        ]
+      },
+      "cost": 1.663687855175894,
+      "source": 1839626461,
+      "target": 3888223630
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937379.809612549,
+            6277360.559426552
+          ],
+          [
+            937381.201106184,
+            6277389.243721535
+          ]
+        ]
+      },
+      "cost": 28.7180262770751,
+      "source": 1839626461,
+      "target": 5435790547
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937345.4553667251,
+            6277391.214718064
+          ],
+          [
+            937381.201106184,
+            6277389.243721535
+          ]
+        ]
+      },
+      "cost": 35.80003794388323,
+      "source": 1839626461,
+      "target": "06a1045a-266c-4232-8cf5-2aa8bd56555d"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937316.090336019,
+            6277392.841995
+          ],
+          [
+            937314.4195711871,
+            6277372.911903558
+          ]
+        ]
+      },
+      "cost": 19.999999999863768,
+      "source": 1839626462,
+      "target": "061fa00f-24b8-4e73-9460-c95e80e26e78"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937325.4857010421,
+            6277392.315832276
+          ],
+          [
+            937316.090336019,
+            6277392.841995
+          ]
+        ]
+      },
+      "cost": 9.410086669556675,
+      "source": 1839626462,
+      "target": 1845368773
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937317.6376265794,
+            6277419.316989739
+          ],
+          [
+            937316.090336019,
+            6277392.841995
+          ]
+        ]
+      },
+      "cost": 26.520170710905123,
+      "source": 1839626462,
+      "target": "0d8c2dab-04a1-4e1f-8dd5-abcc7bbe6a34"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937321.3112201373,
+            6277319.17953234
+          ],
+          [
+            937341.2796341821,
+            6277318.05594855
+          ]
+        ]
+      },
+      "cost": 19.999999999960664,
+      "source": 1845368571,
+      "target": "74be0594-4923-4399-9c6e-9417a959bd1e"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937332.3207177768,
+            6277346.234288474
+          ],
+          [
+            937322.6470540267,
+            6277346.590719341
+          ],
+          [
+            937321.3112201373,
+            6277319.17953234
+          ]
+        ]
+      },
+      "cost": 37.12394536278957,
+      "source": 1845368571,
+      "target": 1845368609
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937324.8623118936,
+            6277380.960909197
+          ],
+          [
+            937324.6842007083,
+            6277375.495615338
+          ],
+          [
+            937333.9571142914,
+            6277375.190102121
+          ]
+        ]
+      },
+      "cost": 14.746140431891082,
+      "source": 1845368707,
+      "target": 1845368746
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937324.8623118936,
+            6277380.960909197
+          ],
+          [
+            937333.0554264159,
+            6277380.485666113
+          ],
+          [
+            937332.9552388742,
+            6277378.567721077
+          ],
+          [
+            937326.198145783,
+            6277378.9750722
+          ],
+          [
+            937326.3317291721,
+            6277381.164584813
+          ],
+          [
+            937334.2688088655,
+            6277380.689341717
+          ]
+        ]
+      },
+      "cost": 27.04168544791861,
+      "source": 1845368741,
+      "target": 1845368746
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937325.4857010421,
+            6277392.315832276
+          ],
+          [
+            937324.8623118936,
+            6277380.960909197
+          ]
+        ]
+      },
+      "cost": 11.372022342385526,
+      "source": 1845368746,
+      "target": 1845368773
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937325.4857010421,
+            6277392.315832276
+          ],
+          [
+            937345.4553667251,
+            6277391.214718064
+          ]
+        ]
+      },
+      "cost": 19.999999999935653,
+      "source": 1845368773,
+      "target": "06a1045a-266c-4232-8cf5-2aa8bd56555d"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937319.4187887937,
+            6277439.195362349
+          ],
+          [
+            937317.6376265794,
+            6277419.316989739
+          ]
+        ]
+      },
+      "cost": 19.958011835865054,
+      "source": 1845374850,
+      "target": "0d8c2dab-04a1-4e1f-8dd5-abcc7bbe6a34"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937378.9079246735,
+            6277341.227285041
+          ],
+          [
+            937398.4890231043,
+            6277340.174966052
+          ]
+        ]
+      },
+      "cost": 19.609354681109895,
+      "source": 3286558925,
+      "target": 5435790548
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937421.8993787726,
+            6277345.086952154
+          ],
+          [
+            937398.4890231043,
+            6277340.174966052
+          ]
+        ]
+      },
+      "source": 3286558925,
+      "target": "building_('way', 37787399)"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937471.3698937265,
+            6277301.120445966
+          ],
+          [
+            937491.3318862088,
+            6277299.888027151
+          ]
+        ]
+      },
+      "cost": 19.9999999999596,
+      "source": 3489328004,
+      "target": "0b52fc59-f3ad-4767-b302-6f9e84288dad"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937472.3161093983,
+            6277318.975858217
+          ],
+          [
+            937472.0934704167,
+            6277314.698702795
+          ],
+          [
+            937472.0378106715,
+            6277313.731251273
+          ],
+          [
+            937471.3698937265,
+            6277301.120445966
+          ]
+        ]
+      },
+      "cost": 17.880477988651513,
+      "source": 3489328004,
+      "target": 3489328005
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937379.809612549,
+            6277360.559426552
+          ],
+          [
+            937394.9045355008,
+            6277359.744726103
+          ],
+          [
+            937395.906410918,
+            6277359.69380733
+          ],
+          [
+            937399.5242943687,
+            6277359.507105155
+          ]
+        ]
+      },
+      "cost": 19.742758577749814,
+      "source": 3698330357,
+      "target": 5435790547
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937455.2979748216,
+            6277339.914076395
+          ],
+          [
+            937449.7182527673,
+            6277362.9695825
+          ]
+        ]
+      },
+      "cost": 23.721080496947792,
+      "source": 3876938501,
+      "target": "c0f9f456-6bdc-46fb-b232-49bd5c0fd51c"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937457.4215615302,
+            6277379.857666363
+          ],
+          [
+            937456.359768176,
+            6277359.88587138
+          ]
+        ]
+      },
+      "cost": 19.999999999622993,
+      "source": 3876938503,
+      "target": "f163e4ba-10d8-43f4-8f00-8fb119638316"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937448.7943009936,
+            6277404.196934045
+          ],
+          [
+            937452.078225972,
+            6277403.993257874
+          ],
+          [
+            937450.7201281844,
+            6277380.044368986
+          ],
+          [
+            937453.2470806254,
+            6277379.976477123
+          ],
+          [
+            937457.4215615302,
+            6277379.857666363
+          ]
+        ]
+      },
+      "cost": 33.98163635435314,
+      "source": 3876938503,
+      "target": 3876938507
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937490.3498669068,
+            6277378.075505167
+          ],
+          [
+            937483.4035306814,
+            6277378.669558857
+          ],
+          [
+            937464.3790297047,
+            6277379.687936709
+          ],
+          [
+            937461.8854731111,
+            6277379.75582857
+          ],
+          [
+            937457.4215615302,
+            6277379.857666363
+          ]
+        ]
+      },
+      "cost": 32.98298381441845,
+      "source": 3876938503,
+      "target": 4078947383
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937465.5952388707,
+            6277487.722326794
+          ],
+          [
+            937448.7943009936,
+            6277404.196934045
+          ]
+        ]
+      },
+      "source": 3876938507,
+      "target": "building_('way', 403349963)"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937490.3498669068,
+            6277378.075505167
+          ],
+          [
+            937489.6262902166,
+            6277364.463200618
+          ]
+        ]
+      },
+      "cost": 13.631522232655893,
+      "source": 4069223152,
+      "target": 4078947383
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937482.1686259845,
+            6277341.864124181
+          ],
+          [
+            937489.6262902166,
+            6277364.463200618
+          ]
+        ]
+      },
+      "source": 4069223152,
+      "target": "building_('way', 173779243)"
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937515.3302488723,
+            6277424.13248387
+          ],
+          [
+            937490.3498669068,
+            6277378.075505167
+          ]
+        ]
+      },
+      "source": 4078947383,
+      "target": "building_('way', 403349964)"
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937406.5846180533,
+            6277317.116805517
+          ],
+          [
+            937411.5571176892,
+            6277305.8876457075
+          ]
+        ]
+      },
+      "source": "37595f02-1da6-4ce1-b241-329018b3dac2",
+      "target": "building_('way', 662621183)"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937519.1087942303,
+            6277345.040528817
+          ],
+          [
+            937518.2790009009,
+            6277325.057750155
+          ]
+        ]
+      },
+      "cost": 20.0000000004824,
+      "source": "c4a0302a-5bd2-452f-84e0-d6d77864cb1e",
+      "target": "ef4df096-1adf-4c92-941f-0b7bf0e6ea8c"
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937481.5780809498,
+            6277235.199207624
+          ],
+          [
+            937491.3318862088,
+            6277299.888027151
+          ]
+        ]
+      },
+      "source": "0b52fc59-f3ad-4767-b302-6f9e84288dad",
+      "target": "building_('way', 37787397)"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937314.4195711871,
+            6277372.911903558
+          ],
+          [
+            937312.7488063552,
+            6277352.981812117
+          ]
+        ]
+      },
+      "cost": 19.999999999863768,
+      "source": "061fa00f-24b8-4e73-9460-c95e80e26e78",
+      "target": "cce24b16-9211-4861-85fd-e1e4a0f80088"
+    },
+    {
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937456.359768176,
+            6277359.88587138
+          ],
+          [
+            937455.2979748216,
+            6277339.914076395
+          ]
+        ]
+      },
+      "cost": 20.000000000559183,
+      "source": "f163e4ba-10d8-43f4-8f00-8fb119638316",
+      "target": "c0f9f456-6bdc-46fb-b232-49bd5c0fd51c"
+    },
+    {
+      "relation": "access_edge",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            937450.8702990351,
+            6277323.938189458
+          ],
+          [
+            937455.2979748216,
+            6277339.914076395
+          ]
+        ]
+      },
+      "source": "c0f9f456-6bdc-46fb-b232-49bd5c0fd51c",
+      "target": "building_('way', 173779197)"
+    }
+  ]
+}
